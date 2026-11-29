@@ -830,8 +830,8 @@ body.modo-claro .btn-tema:focus-visible {
 }
 
 /* Legenda das imagens no modal "Antes das identidades" */
-.antes-card .legenda-imagem {
-  font-size: 0.75rem !important; /* Garante que fique menor que o texto */
+.antes-card p.legenda-imagem {
+  font-size: 0.75rem;
   color: var(--texto-suave);
   font-style: italic;
   margin: 0.2rem 0 1rem 0;
@@ -950,4 +950,112 @@ dialog#modal-institucional .modal-conteudo {
     max-width: 96vw;
     padding: 1.2rem 1.1rem 1rem;
   }
+}
+
+/* ---------- ACORDEÃO NA TIMELINE PRINCIPAL ---------- */
+.timeline-card.acordeao-card {
+  position: relative;
+  width: 100%;
+}
+
+/* O botão principal do card da timeline */
+.timeline-card .acordeao-botao.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+  text-align: left;
+  /* O estilo base do .card já cuida do fundo e da borda */
+}
+
+/* Ajuste no título do card quando ele é botão */
+.timeline-card .acordeao-botao h2 {
+  font-size: 1rem;
+  line-height: 1.3;
+  margin: 0.5rem 0 0;
+  color: var(--texto);
+  padding-right: 1.5rem; /* Espaço para a setinha */
+}
+
+/* A setinha da timeline */
+.timeline-card .acordeao-botao .seta {
+  position: absolute;
+  right: 1rem;
+  top: 1rem;
+  font-size: 0.8rem;
+  transition: transform 0.3s ease;
+}
+
+/* Gira a setinha quando o card está aberto */
+.timeline-card.aberto .acordeao-botao .seta {
+  transform: rotate(180deg);
+}
+
+/* O conteúdo interno do card da timeline */
+.timeline-card .acordeao-conteudo {
+  padding: 0 1.1rem 1.1rem 1.1rem; /* Alinhado com o padding do card original */
+  margin-top: -0.5rem; /* Junta visualmente com o botão */
+}
+
+/* Imagens dentro da timeline */
+.timeline-imagem {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 0.5rem 0 0.2rem;
+  border: 1px solid var(--borda);
+}
+
+/* Legenda das imagens da timeline */
+.timeline-legenda {
+  font-size: 0.75rem;
+  color: var(--texto-suave);
+  font-style: italic;
+  margin: 0 0 1rem 0;
+  text-align: center;
+}
+
+/* Botão "Ver detalhes completos" */
+.btn-detalhes {
+  transition: background 0.2s, border-color 0.2s;
+}
+.btn-detalhes:hover,
+.btn-detalhes:focus-visible {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: var(--texto-suave) !important;
+}
+
+/* Ajuste de hover no card (o antigo .card:hover ainda funciona,
+   mas vamos garantir que o botão interno não atrapalhe) */
+.timeline-card .acordeao-botao.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--cor-eixo, var(--borda));
+}
+
+/* Links dentro do acordeão da timeline */
+.timeline-card .acordeao-conteudo .fonte a {
+  color: var(--cor-eixo, var(--texto));
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.timeline-card .acordeao-conteudo .fonte a:hover,
+.timeline-card .acordeao-conteudo .fonte a:focus-visible {
+  text-decoration-thickness: 2px;
+  outline: none;
+}
+
+/* Links dentro da legenda da imagem da timeline */
+.timeline-legenda a {
+  color: var(--cor-eixo, var(--texto));
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.timeline-legenda a:hover,
+.timeline-legenda a:focus-visible {
+  text-decoration-thickness: 2px;
+  outline: none;
 }
