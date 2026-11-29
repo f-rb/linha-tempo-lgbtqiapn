@@ -28,6 +28,48 @@
       "titulo": "Monossexismo",
       "resumo": "Estrutura regulatória que se dirige, de forma excludente e violenta, às orientações não monossexuais — aquelas em que a atração afetivo-sexual se dirige a mais de uma identidade de gênero. Opera como o heterossexismo e a heteronormatividade: produz pressão social para que pessoas bissexuais e não monossexuais 'escolham um lado' ou se enquadrem em categorias monossexuais.",
       "fonte": "CREPOP/CFP (2023); JAEGER (2018); EISNER (2013); Resolução CFP 08/2022."
+    },
+    {
+      "id": "guarda-chuva-bi",
+      "titulo": "Termo guarda-chuva Bi+",
+      "resumo": "O termo guarda-chuva é usado para falar sobre um grupo de identidades que compartilham experiências e lutas políticas, sem apagar as diferenças entre elas. O guarda-chuva Bi+ abrange pessoas que sentem atração por mais de um gênero, incluindo bissexuais, pansexuais, polissexuais, omnissexuais e pessoas de sexualidade fluida. Ele reconhece a diversidade interna e evita a falsa ideia de que a bissexualidade é uma coisa só.",
+      "fonte": "EISNER, Shiri. Bisexual Politics. Ilustração: Shiri Eisner (bidyke.tumblr.com), adaptada para a Feira Maker.",
+      "imagem": "img/conceitos/guarda_chuva_bi.png",
+      "legenda": "Ilustração do guarda-chuva Bi+, criada por Shiri Eisner (bidyke.tumblr.com). Adaptada e traduzida por IA para fins educacionais.",
+      "alt": "Ilustração de um guarda-chuva nas cores rosa, roxo e azul, com um rosto sorridente e textos explicando identidades como pansexualidade, polissexualidade e fluidez."
+    },
+    {
+      "id": "bissexualidade",
+      "titulo": "Bissexualidade",
+      "resumo": "A bissexualidade é a atração sexual ou romântica por mais de um gênero. A bandeira bissexual foi desenhada em 1998 por Michael Page. O rosa representa a atração por pessoas do mesmo gênero, o azul a atração por pessoas de gênero diferente, e a faixa roxa no centro simboliza a fluidez e a diversidade da bissexualidade, representando a atração por ambos os gêneros.",
+      "fonte": "Bisexual Resource Center (BRC); Michael Page (1998).",
+      "imagem": "img/conceitos/bandeira_bi.png",
+      "legenda": "Bandeira do Orgulho Bissexual. Desenhada por Michael Page em 1998.",
+      "alt": "Bandeira com três faixas horizontais: rosa na parte superior, roxa no centro e azul na parte inferior."
+    },
+    {
+      "id": "apagamento-bi",
+      "titulo": "Apagamento Bi (Bisexual Erasure)",
+      "resumo": "Fenômeno em que a bissexualidade é ignorada, negada ou falsamente explicada, tanto pela cultura heterossexual quanto pela própria comunidade LGBTQIA+. Ocorre quando se assume que alguém é hétero se está com alguém do gênero oposto, ou gay/lésbica se está com alguém do mesmo gênero. Também inclui a ideia de que a bissexualidade é 'uma fase' ou 'confusão'. O apagamento invisibiliza a existência e as pautas específicas das pessoas bissexuais.",
+      "fonte": "Comunidade Bi+ (r/BiErasure, Reddit) e Bisexual Resource Center."
+    },
+    {
+      "id": "pansexualidade",
+      "titulo": "Pansexualidade",
+      "resumo": "A pansexualidade (frequentemente abreviada como pan) é uma orientação sexual que descreve um indivíduo que sente atração sexual ou romântica por indivíduos independentemente do gênero. Alguns indivíduos pansexuais podem ser descritos como 'cegos ao gênero'. A bandeira pansexual tem faixas rosa (atração por mulheres), amarela (atração por pessoas não binárias) e azul (atração por homens), simbolizando a inclusividade de todos os gêneros.",
+      "fonte": "Manual de Comunicação LGBTI+ (Aliança Nacional LGBTI, 2018).",
+      "imagem": "img/conceitos/bandeira_pan.png",
+      "legenda": "Bandeira do Orgulho Pansexual. As cores representam atração por mulheres (rosa), pessoas não binárias (amarelo) e homens (azul).",
+      "alt": "Bandeira com três faixas horizontais: rosa na parte superior, amarela no centro e azul na parte inferior."
+    },
+    {
+      "id": "queer",
+      "titulo": "Queer",
+      "resumo": "Originalmente um insulto pejorativo, o termo 'queer' foi ressignificado a partir da década de 1990. Hoje, funciona como um termo guarda-chuva para pessoas cuja orientação sexual, identidade ou expressão de gênero não se enquadram nas normas sociais dominantes (heterossexualidade e cisgeneridade). É uma identidade fluida e política, abraçada por quem recusa rótulos tradicionais.",
+      "fonte": "American Psychological Association (APA); Universidade de Melbourne. Citados no material de pesquisa do Grupo 5.",
+      "imagem": "img/conceitos/bandeira_queer.png",
+      "legenda": "Bandeira Queer proposta em 2015. As listras representam atração pelo mesmo sexo (rosa/azul), gêneros não binários (laranja/verde) e os espectros assexual e arromântico (preto/branco).",
+      "alt": "Bandeira com múltiplas faixas horizontais, incluindo rosa, azul, laranja, verde, preto e branco."
     }
   ]
 }

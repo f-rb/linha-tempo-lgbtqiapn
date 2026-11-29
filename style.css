@@ -1059,3 +1059,27 @@ dialog#modal-institucional .modal-conteudo {
   text-decoration-thickness: 2px;
   outline: none;
 }
+
+/* Legenda das imagens nos conceitos */
+.conceito-card p.timeline-legenda {
+  font-size: 0.75rem;
+  color: var(--texto-suave);
+  font-style: italic;
+  margin: 0 0 1rem 0;
+  text-align: center;
+}
+
+/* Ajuste de contraste dos botões de ação no modo claro */
+body.modo-claro .chip.acao {
+  color: var(--texto-claro);
+  border-color: var(--texto-claro);
+  background: rgba(255, 255, 255, 0.6); /* Fundo branco translúcido (efeito vidro) */
+  backdrop-filter: blur(4px); /* Desfoca levemente o que está atrás do botão */
+}
+
+body.modo-claro .chip.acao:hover,
+body.modo-claro .chip.acao:focus-visible {
+  background: var(--texto-claro);
+  color: var(--fundo-card-claro);
+  border-color: var(--texto-claro);
+}
