@@ -19,7 +19,10 @@
       "eixo": "ciencia",
       "pais": "mundo",
       "tipo": "ciencia",
-      "fonte": "Kertbeny, 1869"
+      "fonte": "Kertbeny, 1869",
+      "imagem": "img/timeline/Karl_Maria_Kertbeny-ca_1865.jpg",
+      "legenda": "Karl-Maria Kertbeny em foto de cerca de 1865. Autor desconhecido. Acervo: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Karl_Maria_Kertbeny-ca_1865.jpg). Domínio Público.",
+      "alt": "Retrato em preto e branco de Karl-Maria Kertbeny, um homem de barba e olhar sério, vestindo terno escuro."
     },
     {
       "id": "1892-bissexualidade",
@@ -41,7 +44,10 @@
       "eixo": "direitos",
       "pais": "mundo",
       "tipo": "movimento",
-      "fonte": "Hirschfeld"
+      "fonte": "Hirschfeld",
+      "imagem": "img/timeline/Magnus_Hirschfeld_1934.jpg",
+      "legenda": "Magnus Hirschfeld em 1934. Foto de Max Reiss. Acervo: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Magnus_Hirschfeld_1934.jpg). Licença: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).",
+      "alt": "Retrato em preto e branco de Magnus Hirschfeld, um homem de óculos, terno e gravata, com expressão séria."
     },
     {
       "id": "1905-freud",
@@ -52,7 +58,24 @@
       "eixo": "bi",
       "pais": "mundo",
       "tipo": "ciencia",
-      "fonte": "Freud, Três Ensaios"
+      "fonte": "Freud, Três Ensaios",
+      "imagem": "img/timeline/Freud_1885.jpg",
+      "legenda": "Sigmund Freud em 1885. Autor desconhecido. Acervo: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Freud_1885.jpg). Domínio Público.",
+      "alt": "Retrato em preto e branco de Sigmund Freud, um homem de barba e cabelo escuros, vestindo terno e gravata."
+    },
+    {
+      "id": "1933-nazistas-instituto",
+      "data": "1933-05-06",
+      "ano": 1933,
+      "titulo": "Ataque nazista ao Institut für Sexualwissenschaft",
+      "resumo": "Em 6 de maio de 1933, a União dos Estudantes Alemães, alinhada ao partido nazista, invadiu o Instituto de Pesquisa Sexual de Berlim, fundado por Magnus Hirschfeld. O local era um centro pioneiro de estudos sobre sexualidade e fornecia apoio a pessoas homossexuais e trans. Estudantes saquearam a biblioteca de cerca de 10 mil volumes. Parte do material foi queimada na própria rua; o restante foi levado para a Praça da Ópera (Bebelplatz) e queimado em 10 de maio, junto a outros livros considerados 'antialemães'. O episódio marca um retrocesso brutal na ciência e na luta pelos direitos LGBTQIAPN+.",
+      "eixo": "ciencia",
+      "pais": "mundo",
+      "tipo": "ciencia",
+      "fonte": "Narodowe Archiwum Cyfrowe (Domínio Público). Disponível em: https://commons.wikimedia.org/wiki/File:Nazi_Germany_1933-05-06_Hirschfeld_Sexualwissenschaft_Institut_Berlin_Aktion_wider_den_undeutschen_Geist_Physical_exercise_students_collecting_unwanted_books_for_burning_Truck_Nazi_flags_Narodowe_Archiwum_Cyfrowe_3_1_0_17_12425_34426_PD.jpg",
+      "imagem": "img/timeline/instituto_1933.jpg",
+      "legenda": "Foto de 6 de maio de 1933: estudantes nazistas marcham em frente ao Institut für Sexualwissenschaft, em Berlim, pouco antes do saque. Acervo: Narodowe Archiwum Cyfrowe (Domínio Público).",
+      "alt": "Fotografia histórica em preto e branco mostrando um carro com faixas e militares ou estudantes nazistas em frente ao prédio do instituto, com pessoas observando na calçada."
     },
     {
       "id": "1948-kinsey",
@@ -63,7 +86,10 @@
       "eixo": "bi",
       "pais": "mundo",
       "tipo": "ciencia",
-      "fonte": "Kinsey et al."
+      "fonte": "Kinsey et al.",
+      "imagem": "img/timeline/Alfred-Kinsey.png",
+      "legenda": "Alfred Kinsey em 1952. Autor desconhecido. Acervo: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Alfred-Kinsey.png). Domínio Público.",
+      "alt": "Retrato em preto e branco de Alfred Kinsey, um homem de óculos e cabelo curto, vestindo terno e gravata."
     },
     {
       "id": "1952-dsm1",
@@ -85,7 +111,10 @@
       "eixo": "direitos",
       "pais": "mundo",
       "tipo": "movimento",
-      "fonte": "Stonewall"
+      "fonte": "Stonewall",
+      "imagem": "img/timeline/Stonewall_Inn_April_2019.jpg",
+      "legenda": "Fachada do Stonewall Inn, em Nova York, em abril de 2019. Foto de Antigng. Acervo: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Stonewall_Inn,_April_2019.jpg). Licença: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+      "alt": "Fotografia colorida da fachada do bar Stonewall Inn, com o letreiro iluminado, bandeiras do orgulho e pessoas na calçada."
     },
     {
       "id": "1973-apa",

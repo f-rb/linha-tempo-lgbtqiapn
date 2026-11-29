@@ -52,29 +52,43 @@ function render() {
     artigo.style.setProperty("--cor-eixo", CORES[ev.eixo] || "#888");
     artigo.dataset.id = ev.id;
 
+    // Verifica se o evento tem imagem
+    const temImagem = ev.imagem ? `
+      <img class="timeline-imagem" src="${ev.imagem}" alt="${ev.alt || 'Imagem histórica'}" onerror="this.style.display='none'">
+      ${ev.legenda ? `<p class="timeline-legenda" id="legenda-${ev.id}">${ev.legenda}</p>` : ''}
+    ` : '';
+
     artigo.innerHTML = `
-      <div class="card" role="button" tabindex="0"
-           aria-label="${ev.titulo}, ${ev.data}">
-        <div class="card-topo">
-          <span class="ano">${ev.data}</span>
-          <span class="tag">${LABELS[ev.eixo] || ev.eixo}</span>
+      <article class="timeline-card acordeao-card">
+        <button class="acordeao-botao card" aria-expanded="false" aria-label="${ev.titulo}, ${ev.data}">
+          <div class="card-topo" style="width: 100%;">
+            <span class="ano">${ev.data}</span>
+            <span class="tag">${LABELS[ev.eixo] || ev.eixo}</span>
+          </div>
+          <h2 class="titulo" style="text-align: left; margin-top: 0.5rem;">${ev.titulo}</h2>
+          <span class="seta" aria-hidden="true" style="position: absolute; right: 1rem; top: 1rem;">▼</span>
+        </button>
+        
+        <div class="acordeao-conteudo">
+          ${temImagem}
+          <p>${ev.resumo}</p>
+          <p class="fonte" id="fonte-${ev.id}">Fonte: ${ev.fonte} · ${ev.pais === "brasil" ? "Brasil" : "Mundo"}</p>
         </div>
-        <h2>${ev.titulo}</h2>
-        <p>${ev.resumo}</p>
-        <span class="fonte">Fonte: ${ev.fonte} · ${ev.pais === "brasil" ? "Brasil" : "Mundo"}</span>
-      </div>
+      </article>
     `;
 
-    const card = artigo.querySelector(".card");
-    card.addEventListener("click", () => abrirModal(ev));
-    card.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        abrirModal(ev);
-      }
-    });
-
     timeline.appendChild(artigo);
+
+    // Transforma URLs da fonte em links clicáveis dentro do acordeão
+    const fonteEl = document.getElementById(`fonte-${ev.id}`);
+    if (fonteEl) {
+      escreverFonteComLinks(fonteEl, fonteEl.textContent);
+    }
+    // Transforma URLs da legenda em links clicáveis
+    const legendaEl = document.getElementById(`legenda-${ev.id}`);
+    if (legendaEl) {
+      escreverFonteComLinks(legendaEl, legendaEl.textContent);
+    }
   });
 
   observar();
@@ -400,6 +414,8 @@ function ligarAcordeao() {
   // O evento é capturado no document inteiro para funcionar
   // mesmo nos cards que são criados depois (via JS)
   document.addEventListener("click", (e) => {
+    // NOVO: Se o clique foi em um link, não faz nada (deixa o link abrir)
+    if (e.target.tagName === 'A') return;
     const botao = e.target.closest(".acordeao-botao");
     if (!botao) return;
 
