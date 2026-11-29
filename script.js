@@ -206,20 +206,43 @@ function renderConceitos(conceitos) {
     return;
   }
 
+  // NOVO: Ordena os conceitos alfabeticamente pelo título
+  conceitos.sort((a, b) => a.titulo.localeCompare(b.titulo));
+
   conceitos.forEach(c => {
     const card = document.createElement("article");
     card.className = "conceito-card acordeao-card";
+    
+    // Verifica se o conceito tem imagem
+    const temImagem = c.imagem ? `
+      <img class="timeline-imagem" src="${c.imagem}" alt="${c.alt || 'Imagem ilustrativa'}" onerror="this.style.display='none'">
+      ${c.legenda ? `<p class="timeline-legenda" id="legenda-conceito-${c.id}">${c.legenda}</p>` : ''}
+    ` : '';
+
     card.innerHTML = `
       <button class="acordeao-botao" aria-expanded="false">
         <h3 class="titulo" style="margin: 0;">${c.titulo}</h3>
         <span class="seta" aria-hidden="true">▼</span>
       </button>
       <div class="acordeao-conteudo">
+        ${temImagem}
         <p>${c.resumo}</p>
-        <span class="conceito-fonte">${c.fonte}</span>
+        <p class="conceito-fonte" id="fonte-conceito-${c.id}">${c.fonte}</p>
       </div>
     `;
     lista.appendChild(card);
+
+    // Transforma URLs da fonte em links clicáveis
+    const fonteEl = document.getElementById(`fonte-conceito-${c.id}`);
+    if (fonteEl) {
+      escreverFonteComLinks(fonteEl, fonteEl.textContent);
+    }
+
+    // Transforma URLs da legenda em links clicáveis (se houver imagem)
+    const legendaEl = document.getElementById(`legenda-conceito-${c.id}`);
+    if (legendaEl) {
+      escreverFonteComLinks(legendaEl, legendaEl.textContent);
+    }
   });
 }
 
