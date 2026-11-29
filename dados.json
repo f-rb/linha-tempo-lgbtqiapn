@@ -150,6 +150,17 @@
       "fonte": "CFP"
     },
     {
+      "id": "1985-cfm",
+      "data": "1985-02-09",
+      "ano": 1985,
+      "titulo": "CFM retira a homossexualidade da CID no Brasil",
+      "resumo": "O Conselho Federal de Medicina (CFM) aprova a retirada da homossexualidade do código 302.0 (desvios e transtornos sexuais) da Classificação Internacional de Doenças (CID) no Brasil. O marco antecipou a decisão global da OMS (que ocorreria em 1990) e foi um passo fundamental para a despatologização no país.",
+      "eixo": "ciencia",
+      "pais": "brasil",
+      "tipo": "ciencia",
+      "fonte": "Conselho Federal de Medicina (CFM), 1985. Citado no Manual de Comunicação LGBTI+ (Aliança Nacional LGBTI, 2018)."
+    },
+    {
       "id": "1990-oms",
       "data": "1990-05-17",
       "ano": 1990,
@@ -216,6 +227,17 @@
       "fonte": "AVEN"
     },
     {
+      "id": "2006-maria-da-penha",
+      "data": "2006-08-07",
+      "ano": 2006,
+      "titulo": "Lei Maria da Penha inclui proteção a mulheres de todas as orientações",
+      "resumo": "A Lei nº 11.340 (Lei Maria da Penha) estabelece mecanismos para coibir a violência doméstica e familiar contra a mulher. Em seu texto, a lei deixa explícito que as relações pessoais independem de orientação sexual, garantindo proteção legal também para mulheres lésbicas e bissexuais em situação de violência.",
+      "eixo": "direitos",
+      "pais": "brasil",
+      "tipo": "juridico",
+      "fonte": "Lei nº 11.340/2006. Citada no Manual de Comunicação LGBTI+ (Aliança Nacional LGBTI, 2018)."
+    },
+    {
       "id": "2011-onu",
       "data": "2011",
       "ano": 2011,
@@ -247,6 +269,17 @@
       "pais": "mundo",
       "tipo": "ciencia",
       "fonte": "APA, DSM-5"
+    },
+    {
+      "id": "2015-stf-adocao",
+      "data": "2015-03-05",
+      "ano": 2015,
+      "titulo": "STF garante direito de adoção por casais homoafetivos",
+      "resumo": "A Ministra Cármen Lúcia, do Supremo Tribunal Federal, dá decisão definitiva reconhecendo o direito de adoção por casais homoafetivos em todo o território nacional. Em sua decisão, a ministra destacou que a Constituição Federal não faz distinção entre famílias formadas por pessoas heteroafetivas ou homoafetivas.",
+      "eixo": "direitos",
+      "pais": "brasil",
+      "tipo": "juridico",
+      "fonte": "STF, 2015. Citado no Manual de Comunicação LGBTI+ (Aliança Nacional LGBTI, 2018)."
     },
     {
       "id": "2018-cid11",
@@ -357,6 +390,17 @@
       "pais": "mundo",
       "tipo": "juridico",
       "fonte": "ONU, Report on conversion therapy, 2020. Disponível em: https://docs.un.org/en/A/HRC/44/53"
+    },
+    {
+      "id": "2025-stf-maria-da-penha-trans",
+      "data": "2025-02-21",
+      "ano": 2025,
+      "titulo": "STF estende a Lei Maria da Penha a mulheres trans e travestis",
+      "resumo": "O Supremo Tribunal Federal decide, por unanimidade, que a proteção da Lei Maria da Penha deve ser estendida a mulheres trans, travestis e, em casos de subordinação, a casais homoafetivos masculinos. A decisão reconhece a omissão do Congresso e garante medidas protetivas de urgência a essas populações.",
+      "eixo": "direitos",
+      "pais": "brasil",
+      "tipo": "juridico",
+      "fonte": "STF, MI 7452, 2025. Notícia: https://site.mppr.mp.br/direito/Noticia/STF-determina-incidencia-de-norma-protetiva-da-Lei-Maria-da-Penha-mulheres-trans-e"
     }
   ]
 }
